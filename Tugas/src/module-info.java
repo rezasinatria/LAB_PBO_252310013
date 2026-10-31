@@ -4,5 +4,6 @@
 /**
  * 
  */
-module Tugas {
+module Quiz {
+	requires java.desktop;	
 }
